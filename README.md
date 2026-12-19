@@ -1,6 +1,6 @@
-<div align="center">
 ![Header](https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:7c3aed&height=180&section=header&text=mxskxm&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38)
 
+<div align="center">
 
 # Привет , я Макс (`mxskxm`)
 
