@@ -1,6 +1,8 @@
 <div align="center">
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:7c3aed&height=180&section=header&text=mxskxm&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38)
 
-# Привет 👋, я Макс (`mxskxm`)
+
+# Привет , я Макс (`mxskxm`)
 
 [![Email](https://img.shields.io/badge/Email-thefoxymax5555%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thefoxymax5555@gmail.com)
 [![GitHub followers](https://img.shields.io/github/followers/mxskxm?style=for-the-badge&logo=github&color=181717)](https://github.com/mxskxm)
