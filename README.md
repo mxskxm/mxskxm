@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# Привет , я Макс (`mxskxm`)
+# Привет , я Макс 
 
 [![Email](https://img.shields.io/badge/Email-thefoxymax5555%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thefoxymax5555@gmail.com)
 [![GitHub followers](https://img.shields.io/github/followers/mxskxm?style=for-the-badge&logo=github&color=181717)](https://github.com/mxskxm)
@@ -11,7 +11,7 @@
 
 ---
 
-### 👨‍💻 Обо мне
+### Обо мне
 
 - 🌱 Сейчас активно изучаю **Python** и работу с базами данных (**SQLite**)
 - 💬 Спрашивайте о чём угодно — всегда открыт к общению и новым проектам
